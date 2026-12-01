@@ -1,0 +1,6 @@
+[ECOMMERCE_ANALYSIS.ipynb](https://github.com/user-attachments/files/35675407/ECOMMERCE_ANALYSIS.ipynb)
+[Uploading ECommerce_Analysis.sql…]()
+[order_items.csv.xlsx](https://github.com/user-attachments/files/35675475/order_items.csv.xlsx)
+[products.csv.xlsx](https://github.com/user-attachments/files/35675468/products.csv.xlsx)
+[orders.csv.xlsx](https://github.com/user-attachments/files/35675459/orders.csv.xlsx)
+[customers.csv.xlsx](https://github.com/user-attachments/files/35675452/customers.csv.xlsx)
